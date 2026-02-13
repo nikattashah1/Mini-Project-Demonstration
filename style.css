@@ -1,0 +1,83 @@
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    color: #8c1d40;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main container to center content */
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* Header layout using Flexbox */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header img {
+    width: 130px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+/* Navigation styling */
+nav {
+    margin: 15px 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #8c1d40;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+nav a:hover {
+    color: #ff66a3;
+}
+
+/* Headings */
+h2, h3 {
+    border-bottom: 2px solid #f3a6c8;
+    padding-bottom: 5px;
+}
+
+/* Horizontal line */
+hr {
+    border: none;
+    height: 1px;
+    background-color: #f3a6c8;
+    margin: 20px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+}
+footer a {
+    text-decoration: none;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    img, video, iframe {
+        max-width: 100%;
+        height: auto;
+    }
+}
